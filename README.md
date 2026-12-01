@@ -1,7 +1,7 @@
 <h1 align="center">📚 Library Management System</h1>
 
 <p align="center">
-  <img src="assets/coding-animation.gif" width="650">
+  <img src="assets/library-management-animation.gif" width="650">
 </p>
 
 <h3 align="center">
